@@ -1,0 +1,5 @@
+{
+  "name": "wh-ctrl-site",
+  "private": true,
+  "dependencies": { "@vercel/blob": "latest" }
+}
